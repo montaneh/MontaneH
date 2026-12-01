@@ -4,7 +4,7 @@
 
 👋 Hi, I'm a multi-talented personality, so-called "slash girl[斜杠青年]" in China, with multi-hobbies in the HCI, AI tech, yoga, writing, reading, and dancing communities. 
 
-As a Co-founder, AI-Tech Geeker, and AI Product Specialist, I co-founded a start-up, "[1024AI](https://1024ai.com/)", with other geekers, which aims to help youth build promising careers. Welcome new friends and invite more geekers to join us!
+As a Founder, AI-Tech Geeker, and AI Product Specialist, I founded a start-up, "[1024AI](https://1024ai.com/)", with other geekers, which aims to help youth build promising careers. Welcome new friends and invite more geekers to join us!
 
 As a 10-year Yogi, I initiated "SomaFlow" Yoga. I love to share my knowledge and experience through articles and videos, and 1.5k+ fans across social media have followed me. 
 
